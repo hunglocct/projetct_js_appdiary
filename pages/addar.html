@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Header</title>
+    <link rel="stylesheet" href="/css/addar.css">
+</head>
+
+<body>
+
+    <div class="header">
+        <div class="logo">
+            <img src="/img/Chip.png" alt="">
+            <span>RIKKEI_EDU_BLOG</span>
+        </div>
+
+
+    </div>
+    <main>
+        <main class="add-post-container">
+            <section class="banner">
+                <img src="/img/Image (4).png" alt="Office Banner">
+                <div class="banner-overlay">
+                    <h1>Create New Article</h1>
+                </div>
+            </section>
+
+            <section class="form-section">
+                <form id="add-post-form">
+                    <div class="form-group">
+                        <label for="title">Article Title</label>
+                        <input type="text" id="title" placeholder="Enter title here..." required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="category">Category</label>
+                            <select id="category">
+                                <option value="daily">Daily Journal</option>
+                                <option value="work">Work & Career</option>
+                                <option value="personal">Personal Thoughts</option>
+                                <option value="emotions">Emotions & Feelings</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Publish Date</label>
+                            <input type="date" id="date" value="2026-04-01">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="image-url">Cover Image URL</label>
+                        <input type="text" id="image-url" placeholder="Paste image link or upload...">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="content">Content</label>
+                        <textarea id="content" rows="10" placeholder="Write your story here..."></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn-cancel">Cancel</button>
+                        <button type="submit" class="btn-submit">Publish Article</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+    </main>
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-col logo">
+                <h2>MY BLOG</h2>
+            </div>
+
+            <div class="footer-col">
+                <h4>About</h4>
+                <h5>Rareblocks</h5>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    Nullam dictum aliquet accumsan porta lectus ridiculus in mattis.
+                    Netus sodales in volutpat ullamcorper amet adipiscing fermentum.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li>About</li>
+                    <li>Features</li>
+                    <li>Works</li>
+                    <li>Career</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Help</h4>
+                <ul>
+                    <li>Customer Support</li>
+                    <li>Delivery Details</li>
+                    <li>Terms & Conditions</li>
+                    <li>Privacy Policy</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <ul>
+                    <li>Free eBooks</li>
+                    <li>Development Tutorial</li>
+                    <li>How to - Blog</li>
+                    <li>Youtube Playlist</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-social">
+            <img src="/img/Social.png" alt="">
+        </div>
+    </footer>
+</body>
+
+</html>
