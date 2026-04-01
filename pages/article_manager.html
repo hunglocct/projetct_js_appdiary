@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Header</title>
+  <link rel="stylesheet" href="/css/article_manager.css">
+</head>
+
+<body>
+
+  <div class="header">
+
+    <img src="/img/Mail.png" alt="">
+    <img src="/img/Bell.png" alt="">
+    <img src="/img/Ellipse 6.png" alt="">
+
+
+
+  </div>
+  <main>
+    <section class="ss1">
+      <div>
+        <a>🧑‍🦯‍➡️ Manage Users</a>
+        <a>📕 Manage Entries</a>
+        <a>📖 Manage Article</a>
+        <a>🚪 Log out</a>
+      </div>
+    </section>
+    <section class="ss2">
+      <div class="fun">
+        <div class="pp">
+          
+        </div>
+        <div class="search-box">
+          <input type="text" placeholder="Search for articles">
+        </div>
+      </div>
+      <div class="article-manager-container">
+    <div class="article-header">
+        <button class="btn-add-new">Thêm mới bài viết</button>
+        <h2 class="title-page">Quản lý bài viết</h2>
+    </div>
+
+    <div class="table-responsive">
+        <table class="article-table">
+            <thead>
+                <tr>
+                    <th>Ảnh</th>
+                    <th>Tiêu đề</th>
+                    <th>Chủ đề</th>
+                    <th>Nội dung</th>
+                    <th>Trạng thái</th>
+                    <th>Chỉnh sửa trạng thái</th>
+                    <th>Hành động</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><img src="/img/Bài viết 1.png" alt="cooking" class="img-thumb"></td>
+                    <td>Học nấu cá sốt cà chua</td>
+                    <td>Nấu ăn</td>
+                    <td class="text-truncate">tôi đã học được cách nấu ăn...</td>
+                    <td><span class="badge badge-public">Public</span></td>
+                    <td>
+                        <select class="select-status">
+                            <option>Public</option>
+                            <option>Private</option>
+                        </select>
+                    </td>
+                    <td>
+                        <div class="btn-actions">
+                            <button class="btn-edit">Sửa</button>
+                            <button class="btn-delete">Xóa</button>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td><img src="/img/Bài viết 1.png" alt="it-cv" class="img-thumb"></td>
+                    <td>Bí kíp viết CV ngành IT</td>
+                    <td>IT</td>
+                    <td class="text-truncate">Chia sẻ cách viết CV ấn tượng...</td>
+                    <td><span class="badge badge-private">Private</span></td>
+                    <td>
+                        <select class="select-status">
+                            <option>Private</option>
+                            <option>Public</option>
+                        </select>
+                    </td>
+                    <td>
+                        <div class="btn-actions">
+                            <button class="btn-edit">Sửa</button>
+                            <button class="btn-delete">Xóa</button>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="pagination-footer">
+        <button class="btn-p-nav">← Previous</button>
+        <div class="p-numbers">
+            <span class="p-num active">1</span>
+            <span class="p-num">2</span>
+            <span class="p-num">3</span>
+            <span class="p-dots">...</span>
+            <span class="p-num">8</span>
+            <span class="p-num">9</span>
+            <span class="p-num">10</span>
+        </div>
+        <button class="btn-p-nav">Next →</button>
+    </div>
+</div>
+    </section>
+  </main>
+
+</body>
+
+</html>
