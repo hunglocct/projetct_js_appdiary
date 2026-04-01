@@ -18,54 +18,43 @@
 
     </div>
     <main>
-        <main class="add-post-container">
-            <section class="banner">
-                <img src="/img/Image (4).png" alt="Office Banner">
-                <div class="banner-overlay">
-                    <h1>Create New Article</h1>
+        <div class="box">
+            <h2>📝 Add New Article</h2>
+
+            <form class="form-row">
+
+                <label>Title:</label>
+                <input type="text" placeholder="Enter title">
+
+                <label>Article Categories:</label>
+                <input type="text" placeholder="Enter category" style="background-color: #EFEFEF;">
+
+                <label>Mood:</label>
+                <select style="background-color: #EFEFEF;">
+                    <option>😊 Happy</option>
+                </select>
+
+                <label>Content:</label>
+                <textarea placeholder="Write your content..."></textarea>
+
+                <label>Status:</label>
+                <div class="status">
+                    <input type="radio" name="st"> public
+                    <input type="radio" name="st"> private
                 </div>
-            </section>
 
-            <section class="form-section">
-                <form id="add-post-form">
-                    <div class="form-group">
-                        <label for="title">Article Title</label>
-                        <input type="text" id="title" placeholder="Enter title here..." required>
-                    </div>
+                <div class="upload">
+                    <input type="file" id="file">
+                    <label for="file">
+                        <span class="icon"><img src="/img/Iconup.png" alt=""></span>
+                        <p>Browse and choose the files you want to upload from your computer</p>
+                    </label>
+                </div>
 
-                    <div class="form-row">
-                        <div class="form-group">
-                            <label for="category">Category</label>
-                            <select id="category">
-                                <option value="daily">Daily Journal</option>
-                                <option value="work">Work & Career</option>
-                                <option value="personal">Personal Thoughts</option>
-                                <option value="emotions">Emotions & Feelings</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <label for="date">Publish Date</label>
-                            <input type="date" id="date" value="2026-04-01">
-                        </div>
-                    </div>
+                <button>Add</button>
 
-                    <div class="form-group">
-                        <label for="image-url">Cover Image URL</label>
-                        <input type="text" id="image-url" placeholder="Paste image link or upload...">
-                    </div>
-
-                    <div class="form-group">
-                        <label for="content">Content</label>
-                        <textarea id="content" rows="10" placeholder="Write your story here..."></textarea>
-                    </div>
-
-                    <div class="form-actions">
-                        <button type="button" class="btn-cancel">Cancel</button>
-                        <button type="submit" class="btn-submit">Publish Article</button>
-                    </div>
-                </form>
-            </section>
-        </main>
+            </form>
+        </div>
     </main>
     <footer class="footer">
         <div class="footer-container">

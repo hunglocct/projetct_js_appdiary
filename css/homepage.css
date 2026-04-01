@@ -93,7 +93,8 @@ h2 {
 
 .post-large img {
   width: 100%;
-  height: auto;
+  height: 73%;
+  object-fit: cover;
 }
 
 .post-date {
@@ -185,10 +186,12 @@ h2 {
 .pagination {
   display: flex;
   justify-content: space-between;
+  max-width: 557px;
+  margin: auto;
+
   align-items: center;
-  margin-top: 50px;
+  margin-top: 60px;
   padding-top: 20px;
-  border-top: 1px solid #eee;
 }
 
 .pages span {
